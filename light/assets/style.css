@@ -518,3 +518,12 @@ mark.todo { background: #fbe7b5; color: #6b4a12; padding: 0 3px; border-radius: 
 .legal tr td:last-child { white-space: normal; font-weight: 400; }
 .legal tr:first-child td { font-weight: 600; background: var(--ivory); color: var(--night); }
 @media (max-width: 600px) { .legal table { font-size: 13.5px; } .legal td { padding: 6px 7px; } }
+
+/* старий світлий дизайн: палітра до редизайну */
+:root {
+  --brand: #1aa3b3; --brand-dark: #12808d; --green: #6cbf4a; --navy: #173a5e; --ink: #1f2933;
+  --muted: #5f6b76; --line: #e3e9ee; --bg-alt: #f2f8f9; --radius: 14px; --shadow: 0 6px 24px rgba(23, 58, 94, .08);
+  --night: #173a5e; --night-2: #1d4670; --night-3: #26527f; --gold: #1aa3b3; --gold-dark: #12808d;
+  --cream: #ffffff; --ivory: #f2f8f9; --soft-text: #cfe0ec;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; --serif: var(--sans);
+}
