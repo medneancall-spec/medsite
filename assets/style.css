@@ -640,3 +640,8 @@ mark.todo { background: #fbe7b5; color: #6b4a12; padding: 0 3px; border-radius: 
 .legal tr td:last-child { white-space: normal; font-weight: 400; }
 .legal tr:first-child td { font-weight: 600; background: var(--ivory); color: var(--night); }
 @media (max-width: 600px) { .legal table { font-size: 13.5px; } .legal td { padding: 6px 7px; } }
+
+/* кілька фото поруч у статті */
+.content .photo-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 12px; margin: 20px 0; }
+.content .photo-row img { margin: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (max-width: 480px) { .content .photo-row { gap: 8px; } }
